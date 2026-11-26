@@ -1,0 +1,241 @@
+/* Muse AI Support Widget - styles. No framework needed. */
+
+.muse-support-launcher {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9999;
+  width: 60px;
+  height: 60px;
+  border: 0;
+  border-radius: 50%;
+  background: #ff6b1a;
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(255, 107, 26, 0.45);
+}
+.muse-support-launcher:hover { transform: scale(1.05); }
+.muse-support-launcher .muse-support-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: #111827;
+  color: #fff;
+  font-size: 11px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.muse-support-window {
+  position: fixed;
+  right: 20px;
+  bottom: 92px;
+  z-index: 9999;
+  display: none;
+  flex-direction: column;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  height: 520px;
+  max-height: calc(100vh - 120px);
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111827;
+}
+.muse-support-window.muse-support-open { display: flex; }
+.muse-support-window.muse-support-expanded {
+  width: 560px;
+  height: 640px;
+}
+
+.muse-support-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: #ff6b1a;
+  color: #fff;
+}
+.muse-support-avatar {
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  color: #ff6b1a;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 36px;
+  text-align: center;
+}
+.muse-support-title { flex: 1 1 auto; min-width: 0; }
+.muse-support-title strong { display: block; font-size: 15px; }
+.muse-support-title span { font-size: 12px; opacity: 0.9; }
+.muse-support-header button {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+
+.muse-support-search {
+  display: flex;
+  gap: 6px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #fff7ed;
+}
+.muse-support-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.muse-support-search-count { font-size: 12px; color: #6b7280; align-self: center; white-space: nowrap; }
+.muse-support-search mark { background: #fde68a; color: #111827; }
+
+.muse-support-stats {
+  display: none;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+  font-size: 12px;
+  color: #374151;
+}
+.muse-support-stats.muse-support-show { display: flex; }
+
+.muse-support-messages {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 12px;
+  background: #f9fafb;
+}
+.muse-support-msg { margin: 0 0 10px 0; max-width: 85%; }
+.muse-support-msg-user { margin-left: auto; text-align: right; }
+.muse-support-bubble {
+  display: inline-block;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: left;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.muse-support-msg-user .muse-support-bubble { background: #ff6b1a; color: #fff; border-color: #ff6b1a; }
+.muse-support-msg-user .muse-support-bubble mark { background: #fff; color: #ff6b1a; }
+.muse-support-meta { font-size: 11px; color: #6b7280; margin-top: 3px; }
+.muse-support-ticks { color: #ff6b1a; font-weight: 700; }
+.muse-support-feedback { margin-top: 4px; }
+.muse-support-feedback button {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  border-radius: 8px;
+  padding: 2px 7px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.muse-support-feedback button.muse-support-active { background: #ffedd5; border-color: #ff6b1a; }
+
+.muse-support-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 12px 0 12px;
+  background: #f9fafb;
+}
+.muse-support-chips button {
+  border: 1px solid #fed7aa;
+  background: #fff7ed;
+  color: #9a3412;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.muse-support-typing { font-size: 12px; color: #6b7280; padding: 4px 12px; background: #f9fafb; min-height: 18px; }
+.muse-support-scroll-latest {
+  display: none;
+  margin: 4px auto;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.muse-support-scroll-latest.muse-support-show { display: block; }
+
+.muse-support-emoji-panel {
+  display: none;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px 12px;
+  border-top: 1px solid #e5e7eb;
+  background: #fff;
+}
+.muse-support-emoji-panel.muse-support-show { display: flex; }
+.muse-support-emoji-panel button { border: 0; background: transparent; font-size: 20px; cursor: pointer; }
+
+.muse-support-composer { padding: 10px 12px 12px 12px; border-top: 1px solid #e5e7eb; background: #fff; }
+.muse-support-composer-row { display: flex; gap: 8px; align-items: flex-end; }
+.muse-support-composer textarea {
+  flex: 1;
+  min-width: 0;
+  resize: none;
+  max-height: 120px;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.muse-support-composer button {
+  border: 0;
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: #ff6b1a;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.muse-support-composer button.muse-support-ghost { background: #f3f4f6; color: #111827; }
+.muse-support-counter { font-size: 11px; color: #6b7280; text-align: right; margin-top: 4px; }
+.muse-support-tools { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.muse-support-tools button {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #374151;
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.muse-support-rating { display: none; padding: 10px 12px; border-top: 1px solid #e5e7eb; background: #fffbeb; font-size: 13px; }
+.muse-support-rating.muse-support-show { display: block; }
+.muse-support-rating button { border: 0; background: transparent; font-size: 22px; cursor: pointer; color: #d1d5db; }
+.muse-support-rating button.muse-support-star-on { color: #f59e0b; }
+.muse-support-offline { background: #fef3c7; color: #92400e; font-size: 12px; padding: 8px 12px; border-top: 1px solid #fde68a; }
+
+@media (max-width: 480px) {
+  .muse-support-window.muse-support-expanded { width: calc(100vw - 32px); height: calc(100vh - 120px); }
+}

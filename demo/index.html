@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muse AI Support Widget - Live Demo</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../widget/muse-support-widget.css">
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: #111827; background: #fff7ed; }
+    header { background: #ff6b1a; color: #fff; padding: 48px 20px; text-align: center; }
+    header h1 { margin: 0 0 8px 0; font-size: 42px; }
+    header p { margin: 0; font-size: 18px; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px 20px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 20px; margin: 16px 0; }
+    .card h2 { margin-top: 0; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 6px; }
+    pre { background: #111827; color: #f9fafb; padding: 16px; border-radius: 12px; overflow-x: auto; }
+    .btn { display: inline-block; background: #ff6b1a; color: #fff; border: 0; border-radius: 999px; padding: 12px 20px; font-size: 16px; cursor: pointer; }
+    .note { background: #fef3c7; border: 1px solid #fde68a; border-radius: 12px; padding: 12px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Muse AI Support Widget</h1>
+    <p>Live demo. Tap the orange chat button in the bottom right corner.</p>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Try it now</h2>
+      <p>Click the orange button in the bottom right. Say hello, tap a topic chip, search the conversation, or try the emoji picker and the expand button.</p>
+      <button class="btn" type="button" onclick="window.MuseSupportWidget && window.MuseSupportWidget.open()">Open the chat</button>
+    </div>
+    <div class="card">
+      <h2>How this demo is wired</h2>
+      <p>This page loads the widget from <code>../widget/</code>. The widget calls the backend endpoint in <code>window.MUSE_SUPPORT_ENDPOINT</code>, which defaults to <code>/api/chat</code>.</p>
+      <pre>window.MUSE_SUPPORT_ENDPOINT = "/api/chat";</pre>
+      <p class="note">No backend is connected on this static demo page, so a message gets a clear offline reply. That is the graceful fallback. Deploy <code>worker/worker.js</code> on Cloudflare, point the endpoint at it, and the same widget gets live replies.</p>
+    </div>
+    <div class="card">
+      <h2>Widget Lab</h2>
+      <p>Change the agent name, greeting, accent color, and position by setting <code>window.MUSE_SUPPORT_CONFIG</code> before the widget script loads. See README.md for the full list.</p>
+      <ul>
+        <li>Agent name and greeting</li>
+        <li>Accent color</li>
+        <li>Left or right position</li>
+        <li>Proactive "Need help?" bubble</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>What is inside</h2>
+      <ul>
+        <li>Search inside the conversation with highlighted matches</li>
+        <li>6 topic shortcuts</li>
+        <li>Expandable window, emoji picker, auto-growing input with 0/2000 counter</li>
+        <li>Bold formatting in AI replies, typing timer, scroll-to-latest, delivered ticks</li>
+        <li>Transcript download and end-of-chat 1-5 star rating</li>
+        <li>Live stats: message count, avg reply time, thumbs up/down, average stars</li>
+      </ul>
+    </div>
+  </main>
+  <script>
+    window.MUSE_SUPPORT_ENDPOINT = "/api/chat";
+    window.MUSE_SUPPORT_CONFIG = {
+      agentName: "Muse Support",
+      greeting: "Hi, I am Muse Support. Ask me anything about Muse AI, or pick a topic below.",
+      accent: "#ff6b1a"
+    };
+  </script>
+  <script src="../widget/muse-support-widget.js"></script>
+</body>
+</html>

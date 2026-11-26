@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Muse AI Support Widget favicon</title>
+  <rect width="64" height="64" rx="14" fill="#FF6B1A"/>
+  <path d="M32 10c-11.6 0-21 8.1-21 18.1 0 5.7 3 10.8 7.7 14.1L17 52l10.4-5.2c1.5.3 3 .4 4.6.4 11.6 0 21-8.1 21-18.1S43.6 10 32 10z" fill="#FFFFFF"/>
+  <text x="32" y="36" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FF6B1A" text-anchor="middle">M</text>
+  <circle cx="24" cy="46" r="2.2" fill="#FF6B1A"/>
+  <circle cx="32" cy="46" r="2.2" fill="#FF6B1A"/>
+  <circle cx="40" cy="46" r="2.2" fill="#FF6B1A"/>
+</svg>
