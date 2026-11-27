@@ -11,9 +11,9 @@ A fake pop-up support AI chat window that is real where it counts. It floats on 
 
 ## Live demo
 
-**Live demo link:** `[ADD LIVE DEMO URL HERE]`
+**Live demo link:** `https://git-fed.github.io/muse-ai-support-widget/`
 
-Open the demo, tap the orange button in the bottom right corner, and try it. The demo page at `demo/index.html` loads the widget from `widget/` and shows it working on a sample site. No backend is connected on the static demo, so a message gets a clear offline reply instead of a fake answer. Deploy the worker, point the endpoint at it, and the same widget gets live replies.
+Open the demo, tap the orange button in the bottom right corner, and try it. The demo is `index.html` at the repo root, so GitHub Pages serves the Space as the site. It loads the widget from `widget/` and shows it working on a sample site. No backend is connected on the static demo, so a message gets a clear offline reply instead of a fake answer. Deploy the worker, point the endpoint at it, and the same widget gets live replies.
 
 ## What you get
 
@@ -99,7 +99,8 @@ The worker is a clean stub right now. The exact spot to add the live Muse backen
 | `widget/muse-support-widget.js` | Standalone pop-up chat widget, all v2 features, localStorage history |
 | `widget/muse-support-widget.css` | All widget styles, orange accent, mobile friendly |
 | `worker/worker.js` | Cloudflare Worker stub for `POST /api/chat`, input validation, CORS |
-| `demo/index.html` | Demo site page that loads the widget and shows it working |
+| `index.html` | The Space as a page, served by GitHub Pages at the repo root, loads the widget and shows it working |
+| `demo/index.html` | Same demo page, kept under demo/ |
 | `favicon.svg` | Orange chat-bubble favicon with a white Muse mark |
 | `LICENSE` | MIT License |
 | `.gitignore` | Ignores node modules, Wrangler files, and local env files |
