@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=muse-ai-support-widget&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="muse-ai-support-widget banner" />
 # muse-ai-support-widget
 ![Support Widget hero banner](assets/hero.svg)
 > Pop-up Muse AI support chat widget with a Cloudflare Worker backend — the orange chat bubble for any site.
@@ -21,6 +20,15 @@
 **The orange Muse chat-bubble mark says it all: a friendly orange bubble, a white Muse "M" inside, and three little dots underneath. Tap it, and help pops open.**
 
 A fake pop-up support AI chat window that is real where it counts. It floats on any site, opens a live chat, and talks to a backend through one configurable endpoint. Built to test the Muse AI support widget, and built to ship.
+
+
+## Diagrams
+
+![Install in 3 steps](images/install-3-steps.png)
+
+![What you get — v2 features](images/v2-features.png)
+
+![How the backend works — one endpoint, one reply](images/backend-flow.png)
 
 ## Live demo
 
