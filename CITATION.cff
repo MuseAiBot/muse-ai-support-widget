@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use muse-ai-support-widget, please cite it as below."
+type: software
+title: muse-ai-support-widget
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Pop-up Muse AI support chat widget with a Cloudflare Worker backend — the orange chat bubble for any site."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/muse-ai-support-widget"
+url: "https://museaibot.github.io/muse-ai-support-widget/"
+license: MIT
+keywords:
+  - chat
+  - muse-ai
+  - museai
+  - support
+  - widget
+  - museaiagent
+  - museaiagentic
+  - museaiagents
