@@ -1,6 +1,6 @@
 <div align="center">
 # muse-ai-support-widget
-![Support Widget hero banner](assets/hero.svg)
+
 > Pop-up Muse AI support chat widget with a Cloudflare Worker backend — the orange chat bubble for any site.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
@@ -20,7 +20,6 @@
 **The orange Muse chat-bubble mark says it all: a friendly orange bubble, a white Muse "M" inside, and three little dots underneath. Tap it, and help pops open.**
 
 A fake pop-up support AI chat window that is real where it counts. It floats on any site, opens a live chat, and talks to a backend through one configurable endpoint. Built to test the Muse AI support widget, and built to ship.
-
 
 ## Diagrams
 
